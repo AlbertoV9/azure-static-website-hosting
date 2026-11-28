@@ -2,11 +2,11 @@
 
 A small logistics company wants to increase it's online presence by publishing information about provided services, prices, contact and company details. 
 The solution should be:
-economic 
-low maintanence
-follow basic security best practices 
-highly available 
-support future growth 
+- economic 
+- low maintanence
+- follow basic security best practices 
+- highly available 
+- support future growth 
 
 # Solution
 
