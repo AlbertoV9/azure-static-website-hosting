@@ -1,5 +1,16 @@
-# Azure Static Website Hosting
-In this project I deploy a static website on Azure Static Web Apps. I configure a custom domain in Azure DNS, secure it with HTTPS, protect it through Azure Front Door and Azure WAF, and automate deployments with Github Actions.
+# Azure static website hosting for a small logistics company scenario 
+
+In this project I deploy a static website on Azure blob Storage. I configure a custom domain in Azure DNS, secure it with HTTPS, protect it through Azure Front Door and Azure WAF, and automate deployments with Github Actions.
+
+# Scenario
+
+A small logistics company wants to increase it's online presence by publishing information about provided services, prices, contact and company details. 
+The solution should be:
+economic 
+low maintanence
+follow basic security best practices 
+highly available 
+support future growth 
 
 ## Version 1 - use of the storage account as the hosting service
 
