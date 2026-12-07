@@ -17,10 +17,13 @@ resource newRG 'Microsoft.Resources/resourceGroups@2025-04-01' = {
 }
 
 
-module newStorageAccount 'storageAccountModule.bicep' = {
+module storageAccount 'storageAccountModule.bicep' = {
   scope: newRG
   name: 'storageAccountDeploy'
   params: {
     location: location
   }
 }
+
+
+
