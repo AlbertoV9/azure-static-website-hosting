@@ -25,7 +25,6 @@ In this project I deploy a static website on Azure blob Storage. I configure a c
 
 ## Roadmap
 - Statis Website Hosting
-- Azure Static Web Apps
 - Custom Domain
 - Azure Front Door
 - Azure WAF
