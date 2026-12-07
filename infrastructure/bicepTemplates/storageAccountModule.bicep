@@ -14,6 +14,7 @@ resource storageAccount 'Microsoft.Storage/storageAccounts@2026-09-01' = {
   properties: {
     accessTier: 'Hot'
     supportsHttpsTrafficOnly: true
+    minimumTlsVersion: 'TLS1_2'
   }
 }
 
