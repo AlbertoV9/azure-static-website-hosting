@@ -10,7 +10,6 @@ The first implementation of the project uses Azure Storage Account Static Websit
 
 The goal of this phase is not to build the final production architecture but to gain practical experience with Azure Storage, deployment processes, storage security settings, networking options, data protection capabilities and cost evaluation.
 
-Future versions may replace this architecture with Azure Static Web Apps or Azure App Service.
 
 ---
 
