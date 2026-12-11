@@ -26,4 +26,12 @@ module storageAccount 'storageAccountModule.bicep' = {
 }
 
 
+module azureFrontDoor 'azureFrontDoorModule.bicep' = {
+  scope: newRG
+  name: 'azFD'
+  params: {
+    storageAccountEndpoint: storageAccount.outputs.storageAccountEndpoint
+  }
+
+}
 
