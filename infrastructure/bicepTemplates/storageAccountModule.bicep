@@ -29,3 +29,6 @@ resource blobStaticWebAppDeploy 'Microsoft.Storage/storageAccounts/blobServices@
     }
   }
 }
+
+
+output storageAccountEndpoint string = storageAccount.properties.primaryEndpoints.web
