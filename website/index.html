@@ -1,84 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Azure Cloud Project</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Firetruck Logistics offers practical road freight, distribution and tailored logistics solutions for businesses.">
+  <title>Firetruck Logistics | Your cargo. Our commitment.</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-
-    <header>
-        <nav class="navbar">
-            <div class="logo">Azure Cloud Project</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-
-            <div class="menu-toggle" id="menu-toggle">
-                ☰
-            </div>
-        </nav>
-    </header>
-
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Empowering Business Through Cloud Innovation</h1>
-            <p>Modern Azure solutions designed to accelerate growth, improve security, and drive digital transformation.</p>
-            <a href="#contact" class="btn">Get Started</a>
-        </div>
-    </section>
-
-    <section id="about" class="section">
-        <div class="container">
-            <h2>About Us</h2>
-            <p>
-                Azure Cloud Project specializes in cloud infrastructure, automation,
-                application modernization, and secure Azure deployments.
-                Our mission is to help organizations leverage the full power of
-                Microsoft Azure through innovative, scalable, and reliable solutions.
-            </p>
-
-            <div class="features">
-                <div class="feature-card">
-                    <h3>Cloud Migration</h3>
-                    <p>Seamless migration of workloads to Azure with minimal downtime.</p>
-                </div>
-
-                <div class="feature-card">
-                    <h3>Infrastructure</h3>
-                    <p>Scalable and secure cloud environments designed for growth.</p>
-                </div>
-
-                <div class="feature-card">
-                    <h3>Security</h3>
-                    <p>Advanced cloud security practices to protect your business.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-        <div class="container">
-            <h2>Contact Us</h2>
-
-            <form id="contactForm">
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Your Email" required>
-                <textarea placeholder="Your Message" rows="5" required></textarea>
-                <button type="submit" class="btn">Send Message</button>
-            </form>
-
-            <p id="formMessage"></p>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Azure Cloud Project. All Rights Reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<header class="site-header"><div class="container header-inner">
+  <a class="brand" href="#home" aria-label="Firetruck Logistics home"><span class="brand-icon">🚚</span><span>FIRETRUCK<span class="accent">LOGISTICS</span></span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">☰</button>
+  <nav id="main-nav" class="nav" aria-label="Main navigation"><a href="#services">Services</a><a href="#about">About</a><a href="#pricing">Pricing</a><a class="btn btn-primary nav-cta" href="#contact">Contact Us</a></nav>
+</div></header>
+<main>
+<section id="home" class="hero"><div class="container hero-grid"><div><span class="eyebrow hero-eyebrow">● &nbsp; LOGISTICS MADE SIMPLE</span><h1>Your cargo.<br>Our commitment.<br><span class="accent">Every mile.</span></h1><p class="hero-lead">Practical, reliable freight and delivery solutions for businesses that need to keep moving.</p><div class="actions"><a class="btn btn-primary" href="#contact">Get in Touch →</a><a class="btn btn-outline" href="#services">Explore Services</a></div></div><div class="hero-visual" aria-hidden="true"><svg viewBox="0 0 400 230" role="img"><rect x="20" y="30" width="360" height="170" rx="18" fill="none" stroke="#475569" stroke-width="2"/><g fill="none" stroke="#f97316" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"><path d="M65 80h165v88H65zM230 110h55l45 44v14H230z"/><circle cx="112" cy="175" r="21" fill="#1e293b"/><circle cx="281" cy="175" r="21" fill="#1e293b"/><path d="M249 122h28l26 27h-54z" stroke-width="5"/></g></svg><div class="visual-caption">✓ &nbsp; Built around reliability, clarity and service.</div></div></div></section>
+<section class="highlights"><div class="container highlights-grid"><div><strong>◷ &nbsp; Responsive service</strong><p>Clear communication from enquiry to delivery</p></div><div><strong>✓ &nbsp; Dependable approach</strong><p>Careful handling and practical planning</p></div><div><strong>⌖ &nbsp; Flexible solutions</strong><p>Services tailored to your transport needs</p></div></div></section>
+<section id="services" class="section"><div class="container"><p class="eyebrow">WHAT WE DO</p><h2>Logistics that work for you.</h2><p class="section-intro">Straightforward transport services designed to help businesses focus on what matters most.</p><div class="cards"><article class="card"><div class="card-icon">🚚</div><h3>Road Freight</h3><p>Dependable transport solutions for shipments of all sizes.</p><a href="#contact">Enquire now →</a></article><article class="card"><div class="card-icon">▣</div><h3>Distribution &amp; Delivery</h3><p>Flexible delivery support to keep your business moving.</p><a href="#contact">Enquire now →</a></article><article class="card"><div class="card-icon">⌁</div><h3>Tailored Logistics</h3><p>Transport planning built around your schedule and requirements.</p><a href="#contact">Enquire now →</a></article></div></div></section>
+<section id="about" class="section about-section"><div class="container about-grid"><div class="about-visual" aria-hidden="true"><div class="rings">▣</div></div><div><p class="eyebrow">ABOUT US</p><h2>A straightforward partner for a moving world.</h2><p>At Firetruck Logistics, our focus is simple: helping businesses move goods with less complexity. We believe logistics should be clear, responsive and built around real customer needs.</p><p>Whether you need a one-off shipment or ongoing delivery support, let's find an approach that fits.</p><a class="text-link" href="#contact">Let's talk →</a></div></div></section>
+<section id="pricing" class="section"><div class="container"><div class="pricing-panel"><div><p class="eyebrow">PRICING</p><h2>Clear quotes. No guesswork.</h2><p>Transport costs depend on route, shipment size, timing and service requirements. Tell us what you need and we'll discuss a tailored quote.</p></div><a class="btn btn-primary" href="#contact">Ask for Pricing →</a></div></div></section>
+<section id="contact" class="section contact-section"><div class="container contact-grid"><div><p class="eyebrow">CONTACT</p><h2>Let's get things moving.</h2><p>Have a shipment in mind or want to know more? Reach out to discuss your requirements and explore the next steps.</p><p class="contact-note">Company contact email, phone number and service area will be added here when confirmed.</p></div><div class="contact-box"><h3>Start a conversation</h3><p>We're ready to discuss road freight, delivery and tailored logistics requirements.</p><p><strong>Website</strong><br>firetrucklogistics.com</p><p class="small-note">Contact information coming soon.</p></div></div></section>
+</main>
+<footer><div class="container footer-inner"><div><strong>FIRETRUCK<span class="accent">LOGISTICS</span></strong><p>Practical logistics. Real connections.</p></div><div><p>firetrucklogistics.com</p><p>© <span id="year">2026</span> Firetruck Logistics. All rights reserved.</p></div></div></footer>
+</body></html>
