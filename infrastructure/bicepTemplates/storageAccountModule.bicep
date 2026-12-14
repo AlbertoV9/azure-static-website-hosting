@@ -1,14 +1,16 @@
 
 param location string
+
 param storageAccountName string = 'staticweb${uniqueString(resourceGroup().id)}'
 
+param tags object
 
 
 resource storageAccount 'Microsoft.Storage/storageAccounts@2026-09-01' = {
   location: location
   name: storageAccountName
   sku: {
-    name: 'Standard_ZRS'
+    name: 'Standard_LRS'
   }
   kind: 'StorageV2'
   properties: {
@@ -16,6 +18,7 @@ resource storageAccount 'Microsoft.Storage/storageAccounts@2026-09-01' = {
     supportsHttpsTrafficOnly: true
     minimumTlsVersion: 'TLS1_2'
   }
+  tags: tags
 }
 
 resource blobStaticWebAppDeploy 'Microsoft.Storage/storageAccounts/blobServices@2026-09-01' = {

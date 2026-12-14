@@ -5,6 +5,9 @@ targetScope = 'subscription'
 param location string = 'polandcentral'
 param rgName string = 'staticwebsitehosting'
 
+var tag = {
+  project: 'blobWebHosting'
+}
 
 
 
@@ -14,6 +17,7 @@ param rgName string = 'staticwebsitehosting'
 resource newRG 'Microsoft.Resources/resourceGroups@2025-04-01' = {
   location: location
   name: rgName
+  tags: tag
 }
 
 
@@ -22,6 +26,7 @@ module storageAccount 'storageAccountModule.bicep' = {
   name: 'storageAccountDeploy'
   params: {
     location: location
+    tags: tag
   }
 }
 
@@ -31,6 +36,7 @@ module azureFrontDoor 'azureFrontDoorModule.bicep' = {
   name: 'azFD'
   params: {
     storageAccountEndpoint: storageAccount.outputs.storageAccountEndpoint
+    tags: tag
   }
 
 }

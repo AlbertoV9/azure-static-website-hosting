@@ -13,6 +13,8 @@ param afdRouteName string = 'afdRoute'
 
 param customDomainName string = 'customDomain'
 
+param tags object
+
 var storageHostName = replace(replace(storageAccountEndpoint, 'https://', ''), '/', '')
 
 
@@ -20,6 +22,7 @@ resource frontDoorProfile 'Microsoft.Cdn/profiles@2026-10-01' = {
   name: frontDoorProfileName
   location: 'global'
   sku: { name: 'Standard_AzureFrontDoor' }
+  tags: tags
 }
 
 
@@ -30,6 +33,7 @@ resource afdEndpoint 'Microsoft.Cdn/profiles/afdEndpoints@2026-10-01' = {
   properties: {
     enabledState: 'Enabled'
   }
+  tags: tags
 }
 
 
