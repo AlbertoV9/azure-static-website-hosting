@@ -47,6 +47,11 @@ resource originGroup 'Microsoft.Cdn/profiles/originGroups@2026-10-01' = {
       probeRequestType: 'HEAD'
       probeIntervalInSeconds: 120
     }
+    loadBalancingSettings: {
+      additionalLatencyInMilliseconds: 50
+      sampleSize: 4
+      successfulSamplesRequired: 3
+    }
   }
 }
 
