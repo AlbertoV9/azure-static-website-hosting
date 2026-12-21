@@ -30,7 +30,7 @@ The infrastructure is defined using modular Bicep templates to improve deploymen
 
 ### Version 2: Current Implementation
 
-![Infrastructure Architecture Diagram](documentation/v2StorageAccountWebHosting/infrastructureDiagram.png)
+![Infrastructure Architecture Diagram](documentation/v2StorageAccountWebHosting/infrastructureDiagram.drawio.png)
 
 The current architecture follows this request flow:
 
