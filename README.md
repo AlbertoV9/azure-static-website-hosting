@@ -30,6 +30,10 @@ The infrastructure is defined using modular Bicep templates to improve deploymen
 
 ### Version 2: Current Implementation
 
+[![Infrastructure Architecture](documentation/v2StorageAccountWebHosting/infrastructureDiagram.drawio.png)](documentation/v2StorageAccountWebHosting/infrastructureDiagram.drawio.png)
+
+*Click the diagram to view it in full size.*
+
 The current architecture follows this request flow:
 
 Browser → Cloudflare Proxy → Azure Front Door → Azure Storage Static Website
