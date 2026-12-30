@@ -29,7 +29,7 @@ The main objectives of this implementation are:
 
 The current implementation consists of:
 
-Client -> Azure Front Door -> Azure Storage Static Website Endpoint
+Client -> Clouflare Reverse Proxy -> Azure Front Door -> Azure Storage Static Website Endpoint
 
 Cloudflare is used as the authoritative DNS provider and manages the redirect from the root domain to the www subdomain.
 
