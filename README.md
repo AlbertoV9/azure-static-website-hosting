@@ -50,8 +50,6 @@ Firetruck Logistics is a fictional small logistics company that needs a reliable
 
 ### V2: Public delivery with Azure Front Door Standard
 
-![V2 infrastructure diagram](documentation/v2StorageAccountWebHosting/infrastructureDiagram.drawio.png)
-
 **Request flow:** Browser → Cloudflare DNS/proxy → Azure Front Door Standard → Azure Storage static website origin (public endpoint).
 
 - **Cloudflare:** Parent-domain DNS, proxy, and root-to-`www` redirection.
@@ -60,6 +58,9 @@ Firetruck Logistics is a fictional small logistics company that needs a reliable
 - **Bicep:** Modular infrastructure definition.
 
 The V2 website uses `www.firetrucklogistics.com` as its canonical hostname. V2 remains a useful comparison point: HTTPS protects traffic in transit, but it does not by itself prevent direct access to the public Storage origin.
+
+**Diagram:**  
+![V2 infrastructure diagram](documentation/v2StorageAccountWebHosting/infrastructureDiagram.drawio.png)
 
 ## Project Evolution
 
