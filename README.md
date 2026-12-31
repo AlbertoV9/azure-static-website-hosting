@@ -46,7 +46,7 @@ Firetruck Logistics is a fictional small logistics company that needs a reliable
 
 **Diagram:**  
 
-![V3 infrastructure diagram](documentation/v3StorageAccountWebHosting/infrastructureDiagram.png)
+![V3 infrastructure diagram](documentation/v3StorageAccountWebHostingSecure/v3Diagram.drawio.png)
 
 ### V2: Public delivery with Azure Front Door Standard
 
