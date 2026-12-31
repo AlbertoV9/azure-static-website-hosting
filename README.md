@@ -60,7 +60,7 @@ Firetruck Logistics is a fictional small logistics company that needs a reliable
 The V2 website uses `www.firetrucklogistics.com` as its canonical hostname. V2 remains a useful comparison point: HTTPS protects traffic in transit, but it does not by itself prevent direct access to the public Storage origin.
 
 **Diagram:**  
-![V2 infrastructure diagram](documentation/v2StorageAccountWebHosting/infrastructureDiagram.drawio.png)
+![V2 infrastructure diagram](documentation/v2StorageAccountWebHosting/v2Diagram.drawio.png)
 
 ## Project Evolution
 
