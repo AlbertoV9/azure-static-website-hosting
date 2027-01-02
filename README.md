@@ -145,7 +145,7 @@ Architecture decisions explain the rationale, alternatives, trade-offs, implemen
 
 - [V1 architecture decisions](documentation/v1StorageAccountWebHosting/v1ArchitectureDecisions.md)
 - [V2 architecture decisions](documentation/v2StorageAccountWebHosting/v2ArchitectureDecisions.md)
-- [V3 architecture decisions](documentation/v3StorageAccountWebHosting/v3ArchitecturalDecisions.md)
+- [V3 architecture decisions](documentation/v3StorageAccountWebHostingSecure/v3ArchitecturalDecisions.md)
 
 
 ## Next Steps
